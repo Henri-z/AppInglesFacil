@@ -1,7 +1,6 @@
-// Nome do cache
-const CACHE_NAME = "app-ingles-facil-v1";
+```javascript
+const CACHE_NAME = "app-ingles-facil-cache";
 
-// Arquivos que serão armazenados para funcionar offline
 const ARQUIVOS = [
     "./",
     "./index.html",
@@ -11,13 +10,15 @@ const ARQUIVOS = [
 ];
 
 
-// Instalação do Service Worker
+// ===============================
+// INSTALAÇÃO
+// ===============================
+
 self.addEventListener("install", event => {
 
     event.waitUntil(
 
         caches.open(CACHE_NAME)
-
             .then(cache => {
 
                 return cache.addAll(ARQUIVOS);
@@ -26,43 +27,25 @@ self.addEventListener("install", event => {
 
     );
 
-});
-
-
-// Intercepta as requisições
-self.addEventListener("fetch", event => {
-
-    event.respondWith(
-
-        caches.match(event.request)
-
-            .then(resposta => {
-
-                // Se o arquivo estiver no cache, usa o arquivo salvo
-                if (resposta) {
-                    return resposta;
-                }
-
-                // Caso contrário, tenta buscar normalmente
-                return fetch(event.request);
-
-            })
-
-    );
+    // Ativa imediatamente
+    self.skipWaiting();
 
 });
 
 
-// Ativa a nova versão do Service Worker
+// ===============================
+// ATIVAÇÃO
+// ===============================
+
 self.addEventListener("activate", event => {
 
     event.waitUntil(
 
-        caches.keys().then(nomes => {
+        caches.keys().then(cachesExistentes => {
 
             return Promise.all(
 
-                nomes
+                cachesExistentes
                     .filter(nome => nome !== CACHE_NAME)
                     .map(nome => caches.delete(nome))
 
@@ -72,4 +55,58 @@ self.addEventListener("activate", event => {
 
     );
 
+    // Assume o controle imediatamente
+    self.clients.claim();
+
 });
+
+
+// ===============================
+// REQUISIÇÕES
+// ===============================
+
+self.addEventListener("fetch", event => {
+
+    // Apenas requisições GET
+    if (event.request.method !== "GET") {
+        return;
+    }
+
+    event.respondWith(
+
+        fetch(event.request)
+
+            .then(resposta => {
+
+                // Cria uma cópia da resposta
+                const respostaClone = resposta.clone();
+
+                // Salva a versão mais recente no cache
+                caches.open(CACHE_NAME)
+                    .then(cache => {
+
+                        cache.put(
+                            event.request,
+                            respostaClone
+                        );
+
+                    });
+
+                // Mostra a versão mais recente
+                return resposta;
+
+            })
+
+            .catch(() => {
+
+                // Sem internet:
+                // tenta usar o arquivo salvo
+
+                return caches.match(event.request);
+
+            })
+
+    );
+
+});
+```

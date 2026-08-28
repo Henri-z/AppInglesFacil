@@ -513,28 +513,105 @@ function abrirCategoria(categoria) {
 // FALAR FRASE EM INGLÊS
 // ==========================================
 
+```javascript
+// ==========================================
+// FALAR FRASE EM INGLÊS
+// ==========================================
+
+let vozesDisponiveis = [];
+
+
+// Carrega as vozes disponíveis
+function carregarVozes() {
+
+    vozesDisponiveis = speechSynthesis.getVoices();
+
+}
+
+
+// O iPhone/Safari pode carregar as vozes
+// somente depois que a página já abriu
+speechSynthesis.onvoiceschanged = carregarVozes;
+
+
+// Tenta carregar imediatamente também
+carregarVozes();
+
+
+// ==========================================
+// FUNÇÃO PARA FALAR
+// ==========================================
+
 function falarFrase(texto) {
 
+    // Para qualquer fala anterior
     speechSynthesis.cancel();
 
+
+    // Cria a fala
     const fala = new SpeechSynthesisUtterance(texto);
 
+
+    // Inglês americano
     fala.lang = "en-US";
+
+
+    // Velocidade
     fala.rate = 0.85;
+
+
+    // Tom normal
     fala.pitch = 1;
 
-    const vozes = speechSynthesis.getVoices();
 
-    const vozIngles = vozes.find(voz =>
-        voz.lang === "en-US"
+    // Procura uma voz em inglês
+    let vozIngles = vozesDisponiveis.find(voz =>
+        voz.lang.toLowerCase() === "en-us"
     );
 
-    if (vozIngles) {
-        fala.voice = vozIngles;
+
+    // Se não encontrar en-US,
+    // procura qualquer voz inglesa
+    if (!vozIngles) {
+
+        vozIngles = vozesDisponiveis.find(voz =>
+            voz.lang.toLowerCase().startsWith("en")
+        );
+
     }
 
+
+    // Se encontrou uma voz inglesa,
+    // utiliza essa voz
+    if (vozIngles) {
+
+        fala.voice = vozIngles;
+
+    }
+
+
+    // Quando começar a falar
+    fala.onstart = () => {
+
+        console.log("Fala iniciada:", texto);
+
+    };
+
+
+    // Se ocorrer algum erro
+    fala.onerror = (erro) => {
+
+        console.error("Erro na fala:", erro);
+
+    };
+
+
+    // Executa a fala
     speechSynthesis.speak(fala);
+
 }
+```
+
 
 
 // ==========================================
