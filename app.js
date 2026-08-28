@@ -509,108 +509,24 @@ function abrirCategoria(categoria) {
 }
 
 
-// ==========================================
-// FALAR FRASE EM INGLÊS
-// ==========================================
-
 ```javascript
-// ==========================================
-// FALAR FRASE EM INGLÊS
-// ==========================================
-
-let vozesDisponiveis = [];
-
-
-// Carrega as vozes disponíveis
-function carregarVozes() {
-
-    vozesDisponiveis = speechSynthesis.getVoices();
-
-}
-
-
-// O iPhone/Safari pode carregar as vozes
-// somente depois que a página já abriu
-speechSynthesis.onvoiceschanged = carregarVozes;
-
-
-// Tenta carregar imediatamente também
-carregarVozes();
-
-
-// ==========================================
-// FUNÇÃO PARA FALAR
-// ==========================================
-
 function falarFrase(texto) {
 
-    // Para qualquer fala anterior
-    speechSynthesis.cancel();
+    console.log("BOTÃO DE FALA CLICADO:", texto);
 
-
-    // Cria a fala
     const fala = new SpeechSynthesisUtterance(texto);
 
-
-    // Inglês americano
     fala.lang = "en-US";
-
-
-    // Velocidade
-    fala.rate = 0.85;
-
-
-    // Tom normal
+    fala.rate = 0.8;
     fala.pitch = 1;
 
+    window.speechSynthesis.cancel();
 
-    // Procura uma voz em inglês
-    let vozIngles = vozesDisponiveis.find(voz =>
-        voz.lang.toLowerCase() === "en-us"
-    );
-
-
-    // Se não encontrar en-US,
-    // procura qualquer voz inglesa
-    if (!vozIngles) {
-
-        vozIngles = vozesDisponiveis.find(voz =>
-            voz.lang.toLowerCase().startsWith("en")
-        );
-
-    }
-
-
-    // Se encontrou uma voz inglesa,
-    // utiliza essa voz
-    if (vozIngles) {
-
-        fala.voice = vozIngles;
-
-    }
-
-
-    // Quando começar a falar
-    fala.onstart = () => {
-
-        console.log("Fala iniciada:", texto);
-
-    };
-
-
-    // Se ocorrer algum erro
-    fala.onerror = (erro) => {
-
-        console.error("Erro na fala:", erro);
-
-    };
-
-
-    // Executa a fala
-    speechSynthesis.speak(fala);
+    window.speechSynthesis.speak(fala);
 
 }
 ```
+
 
 
 
