@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inglês para Viagem</title>
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- iPhone -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Inglês Viagem">
+
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <div class="categorias">
+
+            <button onclick="abrirCategoria('basico')">
+                <span class="icone">👋</span>
+                <span>Frases Básicas</span>
+            </button>
+
+            <button onclick="abrirCategoria('aeroporto')">
+                <span class="icone">✈️</span>
+                <span>Aeroporto</span>
+            </button>
+
+            <button onclick="abrirCategoria('hotel')">
+                <span class="icone">🏨</span>
+                <span>Hotel</span>
+            </button>
+
+            <button onclick="abrirCategoria('restaurante')">
+                <span class="icone">🍔</span>
+                <span>Restaurante</span>
+            </button>
+
+            <button onclick="abrirCategoria('compras')">
+                <span class="icone">🛍️</span>
+                <span>Compras</span>
+            </button>
+
+            <button onclick="abrirCategoria('carro')">
+                <span class="icone">🚗</span>
+                <span>Aluguel de Carro</span>
+            </button>
+
+            <button onclick="abrirCategoria('direcoes')">
+                <span class="icone">🗺️</span>
+                <span>Direções</span>
+            </button>
+
+            <button onclick="abrirCategoria('dinheiro')">
+                <span class="icone">💳</span>
+                <span>Dinheiro</span>
+            </button>
+
+            <button onclick="abrirCategoria('emergencia')">
+                <span class="icone">🚨</span>
+                <span>Emergências</span>
+            </button>
+
+            <button onclick="abrirCategoria('palavras')">
+                <span class="icone">🔤</span>
+                <span>Palavras Úteis</span>
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
