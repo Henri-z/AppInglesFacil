@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,80 +21,269 @@
     <link rel="apple-touch-icon" href="assets/icon-192.png">
 
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 
 <body>
 
     <main>
 
-        <button onclick="testeFala()">TESTAR FALA</button>
+        <!-- ============================== -->
+        <!-- BOTÃO TESTAR FALA              -->
+        <!-- ============================== -->
 
-<script>
-function testeFala() {
-    const fala = new SpeechSynthesisUtterance("Hello, how are you?");
-    fala.lang = "en-US";
-    speechSynthesis.speak(fala);
-}
-</script>
+        <button id="botaoTesteVoz" type="button">
+            TESTAR FALA
+        </button>
+
+
+        <!-- ============================== -->
+        <!-- CATEGORIAS                     -->
+        <!-- ============================== -->
 
         <div class="categorias">
 
-            <button onclick="abrirCategoria('basico')">
+
+            <!-- FRASES BÁSICAS -->
+
+            <button type="button" onclick="abrirCategoria('basico')">
+
                 <span class="icone">👋</span>
+
                 <span>Frases Básicas</span>
+
             </button>
 
-            <button onclick="abrirCategoria('aeroporto')">
+
+            <!-- AEROPORTO -->
+
+            <button type="button" onclick="abrirCategoria('aeroporto')">
+
                 <span class="icone">✈️</span>
+
                 <span>Aeroporto</span>
+
             </button>
 
-            <button onclick="abrirCategoria('hotel')">
+
+            <!-- HOTEL -->
+
+            <button type="button" onclick="abrirCategoria('hotel')">
+
                 <span class="icone">🏨</span>
+
                 <span>Hotel</span>
+
             </button>
 
-            <button onclick="abrirCategoria('restaurante')">
+
+            <!-- RESTAURANTE -->
+
+            <button type="button" onclick="abrirCategoria('restaurante')">
+
                 <span class="icone">🍔</span>
+
                 <span>Restaurante</span>
+
             </button>
 
-            <button onclick="abrirCategoria('compras')">
+
+            <!-- COMPRAS -->
+
+            <button type="button" onclick="abrirCategoria('compras')">
+
                 <span class="icone">🛍️</span>
+
                 <span>Compras</span>
+
             </button>
 
-            <button onclick="abrirCategoria('carro')">
+
+            <!-- ALUGUEL DE CARRO -->
+
+            <button type="button" onclick="abrirCategoria('carro')">
+
                 <span class="icone">🚗</span>
+
                 <span>Aluguel de Carro</span>
+
             </button>
 
-            <button onclick="abrirCategoria('direcoes')">
+
+            <!-- DIREÇÕES -->
+
+            <button type="button" onclick="abrirCategoria('direcoes')">
+
                 <span class="icone">🗺️</span>
+
                 <span>Direções</span>
+
             </button>
 
-            <button onclick="abrirCategoria('dinheiro')">
+
+            <!-- DINHEIRO -->
+
+            <button type="button" onclick="abrirCategoria('dinheiro')">
+
                 <span class="icone">💳</span>
+
                 <span>Dinheiro</span>
+
             </button>
 
-            <button onclick="abrirCategoria('emergencia')">
+
+            <!-- EMERGÊNCIAS -->
+
+            <button type="button" onclick="abrirCategoria('emergencia')">
+
                 <span class="icone">🚨</span>
+
                 <span>Emergências</span>
+
             </button>
 
-            <button onclick="abrirCategoria('palavras')">
+
+            <!-- PALAVRAS ÚTEIS -->
+
+            <button type="button" onclick="abrirCategoria('palavras')">
+
                 <span class="icone">🔤</span>
+
                 <span>Palavras Úteis</span>
+
             </button>
+
+
+            <!-- NÚMEROS -->
+
+            <button type="button" onclick="abrirCategoria('numeros')">
+
+                <span class="icone">🔢</span>
+
+                <span>Números</span>
+
+            </button>
+
+
+            <!-- HORÁRIOS -->
+
+            <button type="button" onclick="abrirCategoria('horarios')">
+
+                <span class="icone">🕐</span>
+
+                <span>Horários</span>
+
+            </button>
+
+
+            <!-- TEMPO -->
+
+            <button type="button" onclick="abrirCategoria('tempo')">
+
+                <span class="icone">🌦️</span>
+
+                <span>Tempo</span>
+
+            </button>
+
+
+            <!-- TRÂNSITO -->
+
+            <button type="button" onclick="abrirCategoria('transito')">
+
+                <span class="icone">🚦</span>
+
+                <span>Trânsito</span>
+
+            </button>
+
+
+            <!-- LUGARES -->
+
+            <button type="button" onclick="abrirCategoria('lugares')">
+
+                <span class="icone">📍</span>
+
+                <span>Lugares</span>
+
+            </button>
+
+
+            <!-- DIAS DA SEMANA -->
+
+            <button type="button" onclick="abrirCategoria('dias')">
+
+                <span class="icone">📅</span>
+
+                <span>Dias da Semana</span>
+
+            </button>
+
+
+            <!-- CORES -->
+
+            <button type="button" onclick="abrirCategoria('cores')">
+
+                <span class="icone">🎨</span>
+
+                <span>Cores</span>
+
+            </button>
+
+
+            <!-- ALIMENTOS -->
+
+            <button type="button" onclick="abrirCategoria('alimentos')">
+
+                <span class="icone">🍎</span>
+
+                <span>Alimentos</span>
+
+            </button>
+
 
         </div>
 
     </main>
 
+
+    <!-- ============================== -->
+    <!-- APP.JS                         -->
+    <!-- ============================== -->
+
     <script src="app.js"></script>
+
+
+    <!-- ============================== -->
+    <!-- TESTE DE VOZ                   -->
+    <!-- ============================== -->
+
+    <script>
+
+        document
+            .getElementById("botaoTesteVoz")
+            .addEventListener("click", function () {
+
+                speechSynthesis.cancel();
+
+                const fala =
+                    new SpeechSynthesisUtterance(
+                        "Hello, how are you?"
+                    );
+
+                fala.lang = "en-US";
+
+                fala.rate = 0.99;
+
+                speechSynthesis.speak(fala);
+
+            });
+
+    </script>
+
 
 </body>
 
 </html>
+
