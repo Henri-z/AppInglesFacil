@@ -8,7 +8,6 @@
 
     <title>Inglês para Viagem</title>
 
-    <!-- PWA -->
     <link rel="manifest" href="manifest.json">
 
     <meta name="theme-color" content="#ffffff">
@@ -20,13 +19,22 @@
 
     <link rel="apple-touch-icon" href="assets/icon-192.png">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <main>
+
+        <button onclick="testeFala()">TESTAR FALA</button>
+
+<script>
+function testeFala() {
+    const fala = new SpeechSynthesisUtterance("Hello, how are you?");
+    fala.lang = "en-US";
+    speechSynthesis.speak(fala);
+}
+</script>
 
         <div class="categorias">
 
