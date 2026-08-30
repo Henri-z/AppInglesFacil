@@ -1,0 +1,412 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+header {
+    background: linear-gradient(135deg, #1769e0, #0d47a1);
+    color: white;
+    padding: 28px 20px 24px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+header p {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+main {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 16px 40px;
+}
+
+main h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #172033;
+}
+
+
+/* =========================================
+   CATEGORIAS
+========================================= */
+
+.categorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.categorias button {
+    width: 100%;
+    min-height: 72px;
+    border: none;
+    border-radius: 16px;
+    background: white;
+    color: #172033;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 10px;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease;
+}
+
+.categorias button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.categorias button:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   BOTÃO VOLTAR
+========================================= */
+
+main > button:first-child {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    background: #e8eef8;
+    color: #1769e0;
+    padding: 11px 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 18px;
+}
+
+main > button:first-child:hover {
+    background: #dce6f5;
+}
+
+main > button:first-child:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   BOTÃO EXPLICAR SITUAÇÃO
+========================================= */
+
+#explicarSituacao {
+    width: 100%;
+    min-height: 52px;
+    border: none;
+    border-radius: 13px;
+    background: #1769e0;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 13px 16px;
+    cursor: pointer;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 10px rgba(23, 105, 224, 0.25);
+    transition:
+        transform 0.15s ease,
+        background 0.15s ease;
+}
+
+#explicarSituacao:hover {
+    background: #0d57c7;
+}
+
+#explicarSituacao:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   FRASES
+========================================= */
+
+/* Frase em português */
+
+main > p:nth-of-type(odd) {
+    color: #172033;
+    font-size: 16px;
+    font-weight: 600;
+
+    background: white;
+    border-radius: 14px;
+
+    padding: 14px 15px;
+    margin-bottom: 5px;
+
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Frase em inglês */
+
+main > p:nth-of-type(even) {
+    color: #1769e0;
+    font-size: 17px;
+    font-weight: 600;
+
+    background: white;
+    border-radius: 14px;
+
+    padding: 14px 15px;
+    margin-bottom: 8px;
+
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Primeira frase */
+
+main > p:first-of-type {
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   BOTÃO DE ÁUDIO 🔊
+========================================= */
+
+main > button:not(:first-child) {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #1769e0;
+    color: white;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    /* Pequeno espaço entre inglês e botão */
+    margin-top: 2px;
+
+    /* Grande espaço entre um conjunto e outro */
+    margin-bottom: 45px;
+
+    box-shadow: 0 4px 10px rgba(23, 105, 224, 0.25);
+
+    transition:
+        transform 0.15s ease,
+        background 0.15s ease;
+}
+
+main > button:not(:first-child):hover {
+    background: #0d57c7;
+}
+
+main > button:not(:first-child):active {
+    transform: scale(0.92);
+}
+
+
+/* =========================================
+   SELEÇÃO DE QUANTIDADE
+========================================= */
+
+main select {
+    width: 100%;
+    height: 48px;
+
+    border: 2px solid #d7dfeb;
+    border-radius: 12px;
+
+    background: white;
+    color: #172033;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    padding: 0 14px;
+
+    margin: 4px 0 8px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+main select:focus {
+    border-color: #1769e0;
+}
+
+
+/* =========================================
+   EFEITO DE TOQUE NO CELULAR
+========================================= */
+
+button,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    touch-action: manipulation;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 24px 16px 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 20px 13px 35px;
+    }
+
+    main h2 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+
+    /* CATEGORIAS */
+
+    .categorias {
+        gap: 10px;
+    }
+
+    .categorias button {
+        min-height: 68px;
+        font-size: 15px;
+        border-radius: 14px;
+    }
+
+
+    /* VOLTAR */
+
+    main > button:first-child {
+        width: 100%;
+        min-height: 50px;
+    }
+
+
+    /* EXPLICAR SITUAÇÃO */
+
+    #explicarSituacao {
+        width: 100%;
+        min-height: 52px;
+        margin-bottom: 24px;
+    }
+
+
+    /* FRASE EM PORTUGUÊS */
+
+    main > p:nth-of-type(odd) {
+        padding: 13px;
+        margin-bottom: 5px;
+        font-size: 15px;
+    }
+
+
+    /* FRASE EM INGLÊS */
+
+    main > p:nth-of-type(even) {
+        padding: 13px;
+        margin-bottom: 8px;
+        font-size: 16px;
+    }
+
+
+    /* FALAR */
+
+    main > button:not(:first-child) {
+        width: 100%;
+        height: 50px;
+        margin-top: 2px;
+
+        /* Espaço maior entre os conjuntos */
+        margin-bottom: 45px;
+    }
+}
+
+
+/* =========================================
+   TELAS MAIORES
+========================================= */
+
+@media (min-width: 700px) {
+
+    .categorias {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main {
+        padding-top: 30px;
+    }
+
+
+    /* VOLTAR */
+
+    main > button:first-child {
+        width: 100%;
+    }
+
+
+    /* EXPLICAR SITUAÇÃO */
+
+    #explicarSituacao {
+        width: 100%;
+    }
+
+
+    /* FALAR */
+
+    main > button:not(:first-child) {
+        width: 100%;
+        margin-bottom: 45px;
+    }
+}

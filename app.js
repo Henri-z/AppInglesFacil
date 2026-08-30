@@ -14,10 +14,8 @@ const frases = {
         { pt: "Você fala português?", en: "Do you speak Portuguese?" },
         { pt: "Pode falar mais devagar, por favor?", en: "Could you speak more slowly, please?" },
         { pt: "Você pode me ajudar?", en: "Can you help me?" },
-        { pt: "Eu estou aprendendo inglês", en: "I am learning English" },
         { pt: "Você pode repetir?", en: "Can you repeat that?" },
         { pt: "O que isso significa?", en: "What does this mean?" },
-        { pt: "Eu preciso de ajuda", en: "I need help" },
         { pt: "Tudo bem", en: "It's okay" },
         { pt: "Sim", en: "Yes" },
         { pt: "Não", en: "No" }
@@ -39,31 +37,47 @@ const frases = {
         { pt: "Qual é o número do meu portão?", en: "What is my gate number?" },
         { pt: "A que horas começa o embarque?", en: "What time does boarding start?" },
         { pt: "Preciso mostrar meu passaporte?", en: "Do I need to show my passport?" },
-        { pt: "Onde posso trocar dinheiro?", en: "Where can I exchange money?" }
+        { pt: "Onde posso trocar dinheiro?", en: "Where can I exchange money?" },
+        { pt: "Minha mala não chegou.", en: "My luggage did not arrive." },
+        { pt: "Minha mala está perdida.", en: "My luggage is lost." },
+        { pt: "Minha mala está danificada.", en: "My luggage is damaged." },
+        { pt: "Onde fica o setor de bagagens perdidas?", en: "Where is the lost baggage office?" },
+        { pt: "Onde posso reclamar sobre minha bagagem?", en: "Where can I report my missing luggage?" },
+        { pt: "Preciso despachar esta mala.", en: "I need to check this bag." },
+        { pt: "Posso levar esta mala como bagagem de mão?", en: "Can I take this bag as carry-on luggage?" },
+        { pt: "Onde encontro a companhia aérea?", en: "Where can I find the airline?" },
+        { pt: "Onde fica o balcão da companhia aérea?", en: "Where is the airline counter?" },
+        { pt: "Preciso remarcar meu voo.", en: "I need to change my flight." },
+        { pt: "Posso escolher meu assento?", en: "Can I choose my seat?" },
+        { pt: "Qual é o meu assento?", en: "What is my seat?" },
+        { pt: "O embarque já começou?", en: "Has boarding started?" }
     ],
 
     hotel: [
         { pt: "Eu tenho uma reserva", en: "I have a reservation" },
-        { pt: "Meu nome é...", en: "My name is..." },
+        { pt: "Meu nome é", en: "My name is" },
         { pt: "Onde fica meu quarto?", en: "Where is my room?" },
         { pt: "Qual é o número do quarto?", en: "What is the room number?" },
         { pt: "A que horas é o café da manhã?", en: "What time is breakfast?" },
         { pt: "Preciso de uma toalha", en: "I need a towel" },
-        { pt: "O Wi-Fi funciona?", en: "Does the Wi-Fi work?" },
+        { pt: "A televisão não está funcionando.", en: "The TV is not working." },
+        { pt: "Preciso de uma cama extra.", en: "I need an extra bed." },
+        { pt: "O chuveiro não está esquentando.", en: "The shower is not getting hot." },
+        { pt: "Preciso de mais travesseiros.", en: "I need more pillows." },
+        { pt: "Preciso de um cobertor.", en: "I need a blanket." },
         { pt: "Qual é a senha do Wi-Fi?", en: "What is the Wi-Fi password?" },
         { pt: "Onde fica o elevador?", en: "Where is the elevator?" },
         { pt: "Onde fica a recepção?", en: "Where is the reception?" },
         { pt: "Posso fazer o check-in?", en: "Can I check in?" },
         { pt: "Posso fazer o check-out?", en: "Can I check out?" },
+        { pt: "Não tivemos consumo extra.", en: "We did not have any extra charges." },
         { pt: "Preciso de outra chave", en: "I need another key" },
         { pt: "O ar-condicionado não está funcionando", en: "The air conditioning is not working" },
-        { pt: "O quarto está muito frio", en: "The room is too cold" },
-        { pt: "O quarto está muito quente", en: "The room is too hot" },
         { pt: "Preciso de ajuda com minha bagagem", en: "I need help with my luggage" }
     ],
 
     restaurante: [
-        { pt: "Uma mesa para duas pessoas, por favor", en: "A table for two, please" },
+        { pt: "Uma mesa para 10 pessoas, por favor", en: "A table for ten, please" },
         { pt: "Posso ver o cardápio?", en: "Can I see the menu?" },
         { pt: "Eu gostaria de pedir isso", en: "I would like to order this" },
         { pt: "O que você recomenda?", en: "What do you recommend?" },
@@ -75,15 +89,17 @@ const frases = {
         { pt: "Eu gostaria de um café", en: "I would like a coffee" },
         { pt: "Sem cebola, por favor", en: "No onions, please" },
         { pt: "Sem molho, por favor", en: "No sauce, please" },
-        { pt: "Eu tenho alergia a...", en: "I am allergic to..." },
-        { pt: "Isso contém amendoim?", en: "Does this contain peanuts?" },
-        { pt: "Está delicioso", en: "It's delicious" },
-        { pt: "Posso levar para viagem?", en: "Can I get this to go?" }
+        { pt: "Posso levar para viagem?", en: "Can I get this to go?" },
+        { pt: "Preciso de um guardanapo.", en: "I need a napkin." },
+        { pt: "Preciso de um copo.", en: "I need a glass." },
+        { pt: "Pode recolher os pratos?", en: "Could you clear the plates?" },
+        { pt: "Carne bem passada, por favor.", en: "Well-done meat, please." },
+        { pt: "Carne ao ponto, por favor.", en: "Medium-rare, please." },
+        { pt: "Carne mal passada, por favor.", en: "Rare, please." }
     ],
 
     compras: [
         { pt: "Quanto custa?", en: "How much is it?" },
-        { pt: "Quanto custa isso?", en: "How much does this cost?" },
         { pt: "Você tem outro tamanho?", en: "Do you have another size?" },
         { pt: "Você tem um tamanho maior?", en: "Do you have a bigger size?" },
         { pt: "Você tem um tamanho menor?", en: "Do you have a smaller size?" },
@@ -104,12 +120,13 @@ const frases = {
         { pt: "Onde retiro o carro?", en: "Where do I pick up the car?" },
         { pt: "Onde devolvo o carro?", en: "Where do I return the car?" },
         { pt: "O seguro está incluído?", en: "Is insurance included?" },
-        { pt: "Preciso abastecer o carro", en: "I need to get gas" },
-        { pt: "Onde fica o posto de gasolina?", en: "Where is the gas station?" },
+        { pt: "Preciso abastecer o carro?", en: "Do i need to get gas" },
         { pt: "Pode me ajudar?", en: "Can you help me?" },
         { pt: "Onde está o carro?", en: "Where is the car?" },
         { pt: "Onde estão as chaves?", en: "Where are the keys?" },
         { pt: "O carro não está funcionando", en: "The car is not working" },
+        { pt: "Quais carros posso escolher?", en: "Which cars can I choose from?" },
+        { pt: "Tem GPS nos carros?", en: "Do the cars have GPS?" },
         { pt: "O pneu está furado", en: "The tire is flat" },
         { pt: "Preciso de assistência", en: "I need assistance" },
         { pt: "Onde fica o estacionamento?", en: "Where is the parking lot?" }
@@ -125,15 +142,12 @@ const frases = {
         { pt: "Siga em frente", en: "Go straight" },
         { pt: "Você pode me mostrar no mapa?", en: "Can you show me on the map?" },
         { pt: "Estou procurando este endereço", en: "I am looking for this address" },
-        { pt: "Qual caminho devo seguir?", en: "Which way should I go?" },
         { pt: "É nessa direção?", en: "Is it this way?" },
-        { pt: "Onde fica o centro?", en: "Where is downtown?" },
-        { pt: "Onde fica a estação?", en: "Where is the station?" }
+        { pt: "Onde fica o centro?", en: "Where is downtown?" }
     ],
 
     dinheiro: [
         { pt: "Quanto custa?", en: "How much is it?" },
-        { pt: "Posso pagar com cartão?", en: "Can I pay by card?" },
         { pt: "Você aceita dinheiro?", en: "Do you accept cash?" },
         { pt: "Você aceita cartão?", en: "Do you accept cards?" },
         { pt: "Eu preciso de dinheiro", en: "I need cash" },
@@ -207,7 +221,6 @@ const frases = {
 
     horarios: [
         { pt: "Que horas são?", en: "What time is it?" },
-        { pt: "Que horas são agora?", en: "What time is it now?" },
         { pt: "A que horas abre?", en: "What time does it open?" },
         { pt: "A que horas fecha?", en: "What time does it close?" },
         { pt: "A que horas começa?", en: "What time does it start?" },
@@ -242,10 +255,8 @@ const frases = {
 
     transito: [
         { pt: "Onde fica um posto de gasolina?", en: "Where is a gas station?" },
-        { pt: "Onde posso abastecer?", en: "Where can I get gas?" },
         { pt: "Onde fica o estacionamento?", en: "Where is the parking lot?" },
         { pt: "Onde posso estacionar?", en: "Where can I park?" },
-        { pt: "Tem estacionamento por aqui?", en: "Is there parking around here?" },
         { pt: "Onde fica a estrada principal?", en: "Where is the main road?" },
         { pt: "Onde fica a rodovia?", en: "Where is the highway?" },
         { pt: "Tem trânsito?", en: "Is there traffic?" },
@@ -330,6 +341,58 @@ const frases = {
         { pt: "Hambúrguer", en: "Hamburger" },
         { pt: "Sanduíche", en: "Sandwich" },
         { pt: "Sobremesa", en: "Dessert" }
+    ],
+
+    // NOVA CATEGORIA
+    celular: [
+        { pt: "Qual é a senha do Wi-Fi?", en: "What is the Wi-Fi password?" },
+        { pt: "Tem Wi-Fi aqui?", en: "Is there Wi-Fi here?" },
+        { pt: "Tem uma tomada para carregar meu celular?", en: "Is there an outlet where I can charge my phone?" },
+        { pt: "Posso carregar meu celular aqui?", en: "Can I charge my phone here?" },
+        { pt: "Meu celular está sem bateria.", en: "My phone is out of battery." },
+        { pt: "Meu celular não está funcionando.", en: "My phone is not working." },
+        { pt: "Qual é o sinal do Wi-Fi?", en: "How strong is the Wi-Fi signal?" }
+    ],
+
+    // NOVA CATEGORIA
+    farmacia: [
+        { pt: "Preciso de um remédio para dor de cabeça.", en: "I need something for a headache." },
+        { pt: "Preciso de um remédio para enjoo.", en: "I need something for nausea." },
+        { pt: "Preciso de um remédio para azia.", en: "I need something for heartburn." },
+        { pt: "Preciso de um remédio para dor de garganta.", en: "I need something for a sore throat." },
+        { pt: "Preciso de um remédio para resfriado.", en: "I need something for a cold." },
+        { pt: "Preciso de um remédio para dor.", en: "I need something for pain." },
+        { pt: "Preciso de algo para alergia.", en: "I need something for allergies." },
+        { pt: "Como devo tomar este remédio?", en: "How should I take this medicine?" }
+    ],
+
+    // NOVA CATEGORIA
+    imigracao: [
+        { pt: "Aqui está meu passaporte.", en: "Here is my passport." },
+        { pt: "Estou aqui de férias.", en: "I am here on vacation." },
+        { pt: "Estou viajando a turismo.", en: "I am traveling for tourism." },
+        { pt: "Vou ficar neste hotel.", en: "I am staying at this hotel." },
+        { pt: "Esta é a minha passagem de volta.", en: "This is my return ticket." },
+        { pt: "Tenho uma reserva de hotel.", en: "I have a hotel reservation." },
+        { pt: "Tenho dinheiro suficiente para a viagem.", en: "I have enough money for my trip." },
+        { pt: "Não tenho nada para declarar.", en: "I have nothing to declare." },
+        { pt: "O que preciso declarar?", en: "What do I need to declare?" },
+        { pt: "Onde devo ir?", en: "Where should I go?" }
+    ],
+
+    // NOVA CATEGORIA
+    ingressos: [
+        { pt: "Quanto custa o ingresso?", en: "How much is the ticket?" },
+        { pt: "Quero comprar dois ingressos.", en: "I would like to buy two tickets." },
+        { pt: "Ainda há ingressos disponíveis?", en: "Are there still tickets available?" },
+        { pt: "Que horas começa o passeio?", en: "What time does the tour start?" },
+        { pt: "Quanto tempo dura o passeio?", en: "How long does the tour last?" },
+        { pt: "Onde começa o passeio?", en: "Where does the tour start?" },
+        { pt: "Onde encontro o guia?", en: "Where can I find the guide?" },
+        { pt: "Este ingresso inclui o passeio?", en: "Does this ticket include the tour?" },
+        { pt: "Preciso reservar com antecedência?", en: "Do I need to book in advance?" },
+        { pt: "Posso comprar o ingresso aqui?", en: "Can I buy the ticket here?" },
+        { pt: "Onde é a entrada?", en: "Where is the entrance?" }
     ]
 
 };
@@ -354,7 +417,12 @@ const nomesCategorias = {
     lugares: "Lugares",
     dias: "Dias da Semana",
     cores: "Cores",
-    alimentos: "Alimentos"
+    alimentos: "Alimentos",
+
+    celular: "Celular e Internet",
+    farmacia: "Farmácia",
+    imigracao: "Imigração e Alfândega",
+    ingressos: "Ingressos e Passeios"
 
 };
 
@@ -366,15 +434,13 @@ function abrirCategoria(categoria) {
     main.innerHTML = "";
 
 
-    // BOTÃO VOLTAR
-
     const botaoVoltar = document.createElement("button");
 
     botaoVoltar.textContent = "← Voltar";
 
     botaoVoltar.type = "button";
 
-    botaoVoltar.onclick = function() {
+    botaoVoltar.onclick = function () {
 
         location.reload();
 
@@ -383,16 +449,12 @@ function abrirCategoria(categoria) {
     main.appendChild(botaoVoltar);
 
 
-    // TÍTULO
-
     const titulo = document.createElement("h2");
 
     titulo.textContent = nomesCategorias[categoria];
 
     main.appendChild(titulo);
 
-
-    // FRASES
 
     if (!frases[categoria]) {
 
@@ -401,7 +463,7 @@ function abrirCategoria(categoria) {
     }
 
 
-    frases[categoria].forEach(function(frase) {
+    frases[categoria].forEach(function (frase) {
 
         const portugues = document.createElement("p");
 
@@ -424,7 +486,7 @@ function abrirCategoria(categoria) {
         botao.type = "button";
 
 
-        botao.onclick = function() {
+        botao.onclick = function () {
 
             falarFrase(frase.en);
 
@@ -453,7 +515,7 @@ function falarFrase(texto) {
     const vozes = speechSynthesis.getVoices();
 
 
-    const vozAmericana = vozes.find(function(voz) {
+    const vozAmericana = vozes.find(function (voz) {
 
         return voz.lang === "en-US";
 

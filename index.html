@@ -1,289 +1,335 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
 
-    <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
 
-    <title>Inglês para Viagem</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="manifest" href="manifest.json">
+<title>Inglês para Viagem</title>
 
-    <meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.json">
 
-    <!-- iPhone -->
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="Inglês Viagem">
+<meta name="theme-color" content="#ffffff">
 
-    <link rel="apple-touch-icon" href="assets/icon-192.png">
+<!-- iPhone -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Inglês Viagem">
 
-    <link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+
+<link rel="stylesheet" href="style.css">
+
 
 </head>
 
-
 <body>
 
-    <main>
 
-        <!-- ============================== -->
-        <!-- QUE EXPLICA A SITUAÇÃO              -->
-        <!-- ============================== -->
+<main>
 
-        <button id="botaoTesteVoz" type="button">
-            EXPLICAR SITUAÇÃO
+    <!-- ============================== -->
+    <!-- QUE EXPLICA A SITUAÇÃO         -->
+    <!-- ============================== -->
+
+    <button id="botaoTesteVoz" type="button">
+        EXPLICAR SITUAÇÃO
+    </button>
+
+
+    <!-- ============================== -->
+    <!-- CATEGORIAS                     -->
+    <!-- ============================== -->
+
+    <div class="categorias">
+
+
+        <!-- FRASES BÁSICAS -->
+
+        <button type="button" onclick="abrirCategoria('basico')">
+
+            <span class="icone">👋</span>
+
+            <span>Frases Básicas</span>
+
         </button>
 
 
-        <!-- ============================== -->
-        <!-- CATEGORIAS                     -->
-        <!-- ============================== -->
+        <!-- AEROPORTO -->
 
-        <div class="categorias">
+        <button type="button" onclick="abrirCategoria('aeroporto')">
 
+            <span class="icone">✈️</span>
 
-            <!-- FRASES BÁSICAS -->
+            <span>Aeroporto</span>
 
-            <button type="button" onclick="abrirCategoria('basico')">
+        </button>
 
-                <span class="icone">👋</span>
 
-                <span>Frases Básicas</span>
+        <!-- HOTEL -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('hotel')">
 
+            <span class="icone">🏨</span>
 
-            <!-- AEROPORTO -->
+            <span>Hotel</span>
 
-            <button type="button" onclick="abrirCategoria('aeroporto')">
+        </button>
 
-                <span class="icone">✈️</span>
 
-                <span>Aeroporto</span>
+        <!-- RESTAURANTE -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('restaurante')">
 
+            <span class="icone">🍔</span>
 
-            <!-- HOTEL -->
+            <span>Restaurante</span>
 
-            <button type="button" onclick="abrirCategoria('hotel')">
+        </button>
 
-                <span class="icone">🏨</span>
 
-                <span>Hotel</span>
+        <!-- COMPRAS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('compras')">
 
+            <span class="icone">🛍️</span>
 
-            <!-- RESTAURANTE -->
+            <span>Compras</span>
 
-            <button type="button" onclick="abrirCategoria('restaurante')">
+        </button>
 
-                <span class="icone">🍔</span>
 
-                <span>Restaurante</span>
+        <!-- ALUGUEL DE CARRO -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('carro')">
 
+            <span class="icone">🚗</span>
 
-            <!-- COMPRAS -->
+            <span>Aluguel de Carro</span>
 
-            <button type="button" onclick="abrirCategoria('compras')">
+        </button>
 
-                <span class="icone">🛍️</span>
 
-                <span>Compras</span>
+        <!-- DIREÇÕES -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('direcoes')">
 
+            <span class="icone">🗺️</span>
 
-            <!-- ALUGUEL DE CARRO -->
+            <span>Direções</span>
 
-            <button type="button" onclick="abrirCategoria('carro')">
+        </button>
 
-                <span class="icone">🚗</span>
 
-                <span>Aluguel de Carro</span>
+        <!-- DINHEIRO -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('dinheiro')">
 
+            <span class="icone">💳</span>
 
-            <!-- DIREÇÕES -->
+            <span>Dinheiro</span>
 
-            <button type="button" onclick="abrirCategoria('direcoes')">
+        </button>
 
-                <span class="icone">🗺️</span>
 
-                <span>Direções</span>
+        <!-- EMERGÊNCIAS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('emergencia')">
 
+            <span class="icone">🚨</span>
 
-            <!-- DINHEIRO -->
+            <span>Emergências</span>
 
-            <button type="button" onclick="abrirCategoria('dinheiro')">
+        </button>
 
-                <span class="icone">💳</span>
 
-                <span>Dinheiro</span>
+        <!-- PALAVRAS ÚTEIS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('palavras')">
 
+            <span class="icone">🔤</span>
 
-            <!-- EMERGÊNCIAS -->
+            <span>Palavras Úteis</span>
 
-            <button type="button" onclick="abrirCategoria('emergencia')">
+        </button>
 
-                <span class="icone">🚨</span>
 
-                <span>Emergências</span>
+        <!-- NÚMEROS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('numeros')">
 
+            <span class="icone">🔢</span>
 
-            <!-- PALAVRAS ÚTEIS -->
+            <span>Números</span>
 
-            <button type="button" onclick="abrirCategoria('palavras')">
+        </button>
 
-                <span class="icone">🔤</span>
 
-                <span>Palavras Úteis</span>
+        <!-- HORÁRIOS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('horarios')">
 
+            <span class="icone">🕐</span>
 
-            <!-- NÚMEROS -->
+            <span>Horários</span>
 
-            <button type="button" onclick="abrirCategoria('numeros')">
+        </button>
 
-                <span class="icone">🔢</span>
 
-                <span>Números</span>
+        <!-- TEMPO -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('tempo')">
 
+            <span class="icone">🌦️</span>
 
-            <!-- HORÁRIOS -->
+            <span>Tempo</span>
 
-            <button type="button" onclick="abrirCategoria('horarios')">
+        </button>
 
-                <span class="icone">🕐</span>
 
-                <span>Horários</span>
+        <!-- TRÂNSITO -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('transito')">
 
+            <span class="icone">🚦</span>
 
-            <!-- TEMPO -->
+            <span>Trânsito</span>
 
-            <button type="button" onclick="abrirCategoria('tempo')">
+        </button>
 
-                <span class="icone">🌦️</span>
 
-                <span>Tempo</span>
+        <!-- LUGARES -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('lugares')">
 
+            <span class="icone">📍</span>
 
-            <!-- TRÂNSITO -->
+            <span>Lugares</span>
 
-            <button type="button" onclick="abrirCategoria('transito')">
+        </button>
 
-                <span class="icone">🚦</span>
 
-                <span>Trânsito</span>
+        <!-- DIAS DA SEMANA -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('dias')">
 
+            <span class="icone">📅</span>
 
-            <!-- LUGARES -->
+            <span>Dias da Semana</span>
 
-            <button type="button" onclick="abrirCategoria('lugares')">
+        </button>
 
-                <span class="icone">📍</span>
 
-                <span>Lugares</span>
+        <!-- CORES -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('cores')">
 
+            <span class="icone">🎨</span>
 
-            <!-- DIAS DA SEMANA -->
+            <span>Cores</span>
 
-            <button type="button" onclick="abrirCategoria('dias')">
+        </button>
 
-                <span class="icone">📅</span>
 
-                <span>Dias da Semana</span>
+        <!-- ALIMENTOS -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('alimentos')">
 
+            <span class="icone">🍎</span>
 
-            <!-- CORES -->
+            <span>Alimentos</span>
 
-            <button type="button" onclick="abrirCategoria('cores')">
+        </button>
 
-                <span class="icone">🎨</span>
 
-                <span>Cores</span>
+        <!-- CELULAR E INTERNET -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('celular')">
 
+            <span class="icone">📱</span>
 
-            <!-- ALIMENTOS -->
+            <span>Celular e Internet</span>
 
-            <button type="button" onclick="abrirCategoria('alimentos')">
+        </button>
 
-                <span class="icone">🍎</span>
 
-                <span>Alimentos</span>
+        <!-- FARMÁCIA -->
 
-            </button>
+        <button type="button" onclick="abrirCategoria('farmacia')">
 
+            <span class="icone">💊</span>
 
-        </div>
+            <span>Farmácia</span>
 
-    </main>
+        </button>
 
 
-    <!-- ============================== -->
-    <!-- APP.JS                         -->
-    <!-- ============================== -->
+        <!-- IMIGRAÇÃO E ALFÂNDEGA -->
 
-    <script src="app.js"></script>
+        <button type="button" onclick="abrirCategoria('imigracao')">
 
+            <span class="icone">🛂</span>
 
-    <!-- ============================== -->
-    <!-- EXPLICA SITUAÇÃO                   -->
-    <!-- ============================== -->
+            <span>Imigração e Alfândega</span>
 
-    <script>
+        </button>
 
-        document
-            .getElementById("botaoTesteVoz")
-            .addEventListener("click", function () {
 
-                speechSynthesis.cancel();
+        <!-- INGRESSOS E PASSEIOS -->
 
-                const fala =
-                    new SpeechSynthesisUtterance(
-                        "Sorry for the inconvenience. I’m from Brazil and I don’t speak English very well. I appreciate your understanding. I’ll use my phone to communicate with you, okay?"
-                    );
+        <button type="button" onclick="abrirCategoria('ingressos')">
 
-                fala.lang = "en-US";
+            <span class="icone">🎟️</span>
 
-                fala.rate = 0.99;
+            <span>Ingressos e Passeios</span>
 
-                speechSynthesis.speak(fala);
+        </button>
 
-            });
 
-    </script>
+    </div>
+
+</main>
+
+
+<!-- ============================== -->
+<!-- APP.JS                         -->
+<!-- ============================== -->
+
+<script src="app.js"></script>
+
+
+<!-- ============================== -->
+<!-- EXPLICA SITUAÇÃO               -->
+<!-- ============================== -->
+
+<script>
+
+    document
+        .getElementById("botaoTesteVoz")
+        .addEventListener("click", function () {
+
+            speechSynthesis.cancel();
+
+            const fala =
+                new SpeechSynthesisUtterance(
+                    "Sorry for the inconvenience. I’m from Brazil and I don’t speak English very well. I appreciate your understanding. I’ll use my phone to communicate with you, okay?"
+                );
+
+            fala.lang = "en-US";
+
+            fala.rate = 0.99;
+
+            speechSynthesis.speak(fala);
+
+        });
+
+</script>
 
 
 </body>
 
 </html>
-
